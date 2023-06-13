@@ -1,4 +1,16 @@
 
+# Episode 2 - Ægte bomber, falske flag (15. januar 2022)
+
+
+Tre terrorangreb i Italien bliver starten på afsløringen af det hemmeligste af det hemmelige.
+
+https://www.spreaker.com/user/radiolouddk/det-hemmeligeste-af-det-hemmelige-2
+
+### Henvisninger:
+
+
+### Relevant læsning (ikke nævnt i programmet)
+
 # Episode 1 - Ned i kaninhullet (8. januar 2022)
 
 Hvor værterne advarer om, at man risikerer at få rystet sit verdensbillede og fortæller at DHAD vil handle om stay behind og efterretningsverdens mørke kringelkroge.
@@ -20,6 +32,12 @@ https://da.wikipedia.org/wiki/Firmaet_(efterretningstjeneste)
 **Ib-affären**
 
 https://en.wikipedia.org/wiki/IB_affair
+
+**CIA forskning i LSD (MK-Ultra)**
+
+https://en.wikipedia.org/wiki/MKUltra
+
+https://www.cia.gov/readingroom/search/site/mk-ultra
 
 
 
