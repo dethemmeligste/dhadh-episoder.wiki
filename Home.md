@@ -17,6 +17,12 @@ https://filmcentralen.dk/grundskolen/film/stay-behind-min-farfars-hemmelige-krig
 
 https://da.wikipedia.org/wiki/Firmaet_(efterretningstjeneste)
 
+**Ib-affären**
+
+https://en.wikipedia.org/wiki/IB_affair
+
+
+
 ### Relevant læsning (ikke nævnt i programmet)
 
 **Peer Henrik Hansen: Firmaets største bedrift: Den hemmelige krig mod de danske kommunister**
@@ -24,3 +30,4 @@ https://da.wikipedia.org/wiki/Firmaet_(efterretningstjeneste)
 København: Høst & Søn 2005. 
 
 ISBN 978-87-638-0159-1
+
