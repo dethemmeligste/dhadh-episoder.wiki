@@ -13,3 +13,14 @@ https://www.spreaker.com/user/radiolouddk/det-hemmeligste-af-det-hemmelige-1
 
 https://filmcentralen.dk/grundskolen/film/stay-behind-min-farfars-hemmelige-krig
 
+**Firmaet - dansk spionnetværk**
+
+https://da.wikipedia.org/wiki/Firmaet_(efterretningstjeneste)
+
+### Relevant læsning (ikke nævnt i programmet)
+
+**Peer Henrik Hansen: Firmaets største bedrift: Den hemmelige krig mod de danske kommunister**
+
+København: Høst & Søn 2005. 
+
+ISBN 978-87-638-0159-1
